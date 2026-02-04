@@ -1,0 +1,13 @@
+text,intent
+head pain,health_issue
+stomach pain,health_issue
+body pain,health_issue
+no sleep,sleep_problem
+cannot sleep,sleep_problem
+tired whole day,sleep_problem
+heart fast,anxiety
+feeling anxious,anxiety
+panic scared,anxiety
+feeling scared,fear
+afraid alone,fear
+very scared,fear
